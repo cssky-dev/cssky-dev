@@ -22,12 +22,13 @@
     "stats",
     "projects",
     "stack",
-    "about"
+    "about",
+    "buttons"
   ],
   "hero": {
-    "greeting": "Greetine, I'm",
-    "name": "CSSKY",
-    "subtitle": "Your greatest developer",
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "the lengendary developer",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": []
@@ -115,12 +116,16 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:youtube",
-        "url": "https://youtube.com/@Crunchyskyoffical"
+        "icon": "brand:tiktok",
+        "url": "https://www.tiktok.com/@crunchy.sky"
       },
       {
-        "icon": "brand:tiktok",
-        "url": "https://tiktok.com/@crunchy.sky"
+        "icon": "brand:youtube",
+        "url": "https://youtube.com/@CrunchySkyOffical"
+      },
+      {
+        "icon": "brand:codeberg",
+        "url": "https://codeberg.org/cssky-dev"
       }
     ],
     "variant": "chip",
@@ -128,7 +133,19 @@
     "card": true
   },
   "buttons": {
-    "items": [],
-    "card": true
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
   }
 }
